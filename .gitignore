@@ -1,0 +1,6 @@
+data/inmet_zip/
+*.parcial
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+notebooks/pso_enxame.gif
